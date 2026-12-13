@@ -141,7 +141,7 @@
             },
             {
               "name": "학살자 상징",
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/items/da_slayeremblem.png"
+              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/items/slayer.png"
             }
           ]
         },
@@ -159,7 +159,7 @@
             },
             {
               "name": "학살자 상징",
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/items/da_slayeremblem.png"
+              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/items/slayer.png"
             }
           ]
         },
@@ -341,7 +341,7 @@
         },
         {
           "name": "세라핀",
-          "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_seraphine19.png",
+          "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/tft19_seraphine.png",
           "items": [
             {
               "name": "모렐로노미콘",
@@ -548,7 +548,7 @@
         },
         {
           "name": "세라핀",
-          "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_seraphine19.png",
+          "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/tft19_seraphine.png",
           "items": [
             {
               "name": "모렐로노미콘",
@@ -588,7 +588,7 @@
           "items": [
             {
               "name": "여신의 눈물",
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/items/da_tearofthegoddess.png"
+              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/items/da_component_tearofthegoddess.png"
             }
           ]
         },
