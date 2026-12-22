@@ -1,7 +1,7 @@
 {
   "sourceNote": "TFT Note 12월 15일 수정, 12월 22일 갱신",
   "notePublishedAt": "2026-12-15T13:21:37.089Z",
-  "updatedAt": "2026-12-22T07:56:15+09:00",
+  "updatedAt": "2026-12-22T16:58:15+09:00",
   "comps": [
     {
       "name": "베인 그레이브즈",
@@ -1425,11 +1425,11 @@
         "Swiftstriker19 Death By AThousand Cuts",
         "교환의 장",
         "사이버네틱 통신",
-        "고위천사의 지팡이",
         "All That Shimmers",
         "프리즘 티켓",
         "고독한 방패",
-        "길을 내라"
+        "길을 내라",
+        "흐르는 눈물"
       ],
       "augmentTypes": [
         "ITEMS",
@@ -1558,8 +1558,8 @@
       ],
       "earlyUnits": [
         {
-          "name": "애니",
-          "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_annie19.png",
+          "name": "타릭",
+          "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_taric19.png",
           "stars": 2,
           "items": []
         },
@@ -1579,8 +1579,8 @@
           ]
         },
         {
-          "name": "타릭",
-          "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_taric19.png",
+          "name": "애니",
+          "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_annie19.png",
           "stars": 2,
           "items": []
         },
@@ -1597,9 +1597,9 @@
         "All That Shimmers",
         "2인조",
         "파묻힌 보물 III",
-        "작은 꾸러미",
         "서사적 새로고침",
-        "거래 중심지"
+        "거래 중심지",
+        "Trait Ladder"
       ],
       "augmentTypes": [
         "ECON",
@@ -2590,14 +2590,14 @@
         }
       ],
       "augments": [
-        "검 제작자",
         "Sword Smith1",
         "넘치는 대검",
         "챔피언 배달+",
         "화력 집중",
         "고독한 방패",
         "All That Shimmers",
-        "3단계 군단"
+        "3단계 군단",
+        "빛비늘 정수"
       ],
       "augmentTypes": [
         "ITEMS",
