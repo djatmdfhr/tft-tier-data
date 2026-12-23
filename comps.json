@@ -1,7 +1,7 @@
 {
   "sourceNote": "TFT Note 12월 15일 수정, 12월 23일 갱신",
   "notePublishedAt": "2026-12-15T13:21:37.089Z",
-  "updatedAt": "2026-12-23T07:56:18+09:00",
+  "updatedAt": "2026-12-23T16:58:12+09:00",
   "comps": [
     {
       "name": "베인 그레이브즈",
@@ -648,9 +648,9 @@
         "힘을 실은 제련",
         "영웅 꾸러미",
         "Submit To The Pit",
-        "Stats On Stats",
-        "Stats On Stats II",
-        "권투 교습"
+        "권투 교습",
+        "Three Four Time",
+        "요리용 냄비"
       ],
       "augmentTypes": [
         "ITEMS",
@@ -2590,14 +2590,14 @@
         }
       ],
       "augments": [
-        "Sword Smith1",
+        "All That Shimmers",
+        "빛비늘 정수",
         "넘치는 대검",
         "챔피언 배달+",
         "화력 집중",
         "고독한 방패",
-        "All That Shimmers",
         "3단계 군단",
-        "빛비늘 정수"
+        "간이 대장간"
       ],
       "augmentTypes": [
         "ITEMS",
