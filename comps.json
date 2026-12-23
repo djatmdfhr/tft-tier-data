@@ -1,7 +1,7 @@
 {
-  "sourceNote": "TFT Note 12월 15일 수정, 12월 23일 갱신",
+  "sourceNote": "TFT Note 12월 15일 수정, 12월 24일 갱신",
   "notePublishedAt": "2026-12-15T13:21:37.089Z",
-  "updatedAt": "2026-12-23T16:58:12+09:00",
+  "updatedAt": "2026-12-24T07:56:22+09:00",
   "comps": [
     {
       "name": "베인 그레이브즈",
@@ -1628,12 +1628,12 @@
       "name": "k/da 리롤",
       "tier": "A",
       "playstyle": "1코스트 리롤",
-      "difficulty": "쉬움",
+      "difficulty": "",
       "units": [
         {
           "name": "니코",
           "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_neeko19.png",
-          "stars": 3,
+          "stars": 0,
           "items": [
             {
               "name": "보석 건틀릿",
@@ -1653,14 +1653,14 @@
         {
           "name": "릴리아",
           "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_lillia19.png",
-          "stars": 3,
+          "stars": 0,
           "items": [],
           "boardIndex": 6
         },
         {
           "name": "그라가스",
           "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_gragas19.png",
-          "stars": 3,
+          "stars": 0,
           "items": [
             {
               "name": "크라운가드",
@@ -1680,14 +1680,14 @@
         {
           "name": "이블린",
           "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_evelynn19.png",
-          "stars": 3,
+          "stars": 0,
           "items": [],
           "boardIndex": 0
         },
         {
           "name": "레오나",
           "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_leona19.png",
-          "stars": 1,
+          "stars": 0,
           "items": [],
           "boardIndex": 3
         },
@@ -1701,14 +1701,14 @@
         {
           "name": "에코",
           "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_ekko19.png",
-          "stars": 1,
+          "stars": 0,
           "items": [],
           "boardIndex": 4
         },
         {
           "name": "세라핀",
           "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/tft19_seraphine.png",
-          "stars": 3,
+          "stars": 0,
           "items": [
             {
               "name": "공허의 지팡이",
@@ -1726,70 +1726,12 @@
           "boardIndex": 22
         }
       ],
-      "earlyUnits": [
-        {
-          "name": "케넨",
-          "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_kennen19.png",
-          "stars": 2,
-          "items": []
-        },
-        {
-          "name": "릴리아",
-          "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_lillia19.png",
-          "stars": 2,
-          "items": []
-        },
-        {
-          "name": "니코",
-          "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_neeko19.png",
-          "stars": 2,
-          "items": [
-            {
-              "name": "쇼진의 창",
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/items/da_spearofshojin.png"
-            },
-            {
-              "name": "보석 건틀릿",
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/items/da_jeweledgauntlet.png"
-            }
-          ]
-        },
-        {
-          "name": "세라핀",
-          "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/tft19_seraphine.png",
-          "stars": 2,
-          "items": []
-        }
-      ],
+      "earlyUnits": [],
       "augments": [
-        "프리즘 티켓",
-        "더욱 치명적인 모자",
-        "판도라의 대기석",
-        "KDA19 Star Power",
-        "Chalice Of Power Augment",
-        "지팡이 제작자",
-        "Staff Smith1",
-        "단일 조합 사수"
+        "프리즘 티켓"
       ],
-      "augmentTypes": [
-        "ITEMS",
-        "ECON",
-        "COMBAT"
-      ],
-      "tips": [
-        {
-          "stage": "Stage 2",
-          "tip": "Roll 4 times before Stage 2 carousel to unlock Seraphine and field her. Slam items on Neeko and Lillia for win streak. Don't spend any gold into EXP."
-        },
-        {
-          "stage": "Stage 3",
-          "tip": "Slow roll above 50g on level 5 for your K/DA units and Seraphine. Once you finish 1 cost 3*, level to 6 and roll for the 2 costs."
-        },
-        {
-          "stage": "Stage 4",
-          "tip": "Once you finish Gragas 3, go to level 7 and roll for Eve 3*. Then level for 15 K/DA for more damage. Akali 2 with items cap your board."
-        }
-      ],
+      "augmentTypes": [],
+      "tips": [],
       "intro": "니코와 릴리아의 장수가 많을 경우 플레이하는 것을 추천합니다.\n\n2스테이지 공동 선택 전까지 4회 리롤을 진행하여 세라핀을 해금합니다.\n\n니코, 릴리아, 세라핀, 그라가스의 3성작을 진행하며, 여유가 있다면 이블린 3성도 고려할 수 있습니다.\n\n니코는 스택형 챔피언이지만 성능이 크게 뛰어나지는 않기 때문에 후반에 밸류업을 진행하면서 아이템을 빼는 것도 고려할 수 있습니다.\n\n세라핀의 장수가 부족하다면 세라핀 3성작을 포기하고 15 K/DA를 노리는 것도 고려할 수 있습니다.\n\n프리즘 티켓과의 궁합이 매우 좋으며, 이 경우 이블린 3성작까지 노려볼 수 있습니다.",
       "conditions": [
         "S+ 조건: 프리즘 티켓"
@@ -2828,19 +2770,19 @@
           "stars": 1,
           "items": [
             {
-              "name": "워모그의 갑옷",
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/items/da_warmogsarmor.png"
-            },
-            {
               "name": "수호자의 맹세",
               "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/items/da_protectorsvow.png"
             },
             {
-              "name": "정령의 형상",
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/items/da_spiritvisage.png"
+              "name": "저녁갑주",
+              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/items/da_evenshroud.png"
+            },
+            {
+              "name": "태양불꽃 망토",
+              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/items/da_sunfirecape.png"
             }
           ],
-          "boardIndex": 4
+          "boardIndex": 5
         },
         {
           "name": "알룬",
@@ -2855,12 +2797,8 @@
           "stars": 1,
           "items": [
             {
-              "name": "모렐로노미콘",
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/items/da_morellonomicon.png"
-            },
-            {
-              "name": "최후의 속삭임",
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/items/da_lastwhisper.png"
+              "name": "도적의 장갑",
+              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/items/da_thiefsgloves.png"
             }
           ],
           "boardIndex": 26
@@ -2883,7 +2821,7 @@
               "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/items/da_bramblevest.png"
             }
           ],
-          "boardIndex": 3
+          "boardIndex": 4
         },
         {
           "name": "아펠리오스",
@@ -2947,9 +2885,9 @@
         "전략가의 주방",
         "Royalties",
         "Verticality II",
-        "Advanced Loan Plus",
-        "Advanced Loan",
-        "Slammin"
+        "Slammin",
+        "Belt Overflow",
+        "18 FOURcing"
       ],
       "augmentTypes": [
         "ITEMS",
@@ -2959,7 +2897,7 @@
       "tips": [
         {
           "stage": "Stage 2",
-          "tip": "Play around a win streak Hearsteel opener with Kayn / Ezreal holding items. Try not to overgreed damage items because we want 2x tank item sets."
+          "tip": "Play around a win streak Hearsteel opener with Kayn / Ezreal holding items. Try not to overgreed carry items because we want 2 full tank item sets."
         },
         {
           "stage": "Stage 3",
@@ -4084,6 +4022,12 @@
           "items": []
         },
         {
+          "name": "조이",
+          "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_zoe19.png",
+          "stars": 2,
+          "items": []
+        },
+        {
           "name": "직스",
           "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_ziggs19.png",
           "stars": 2,
@@ -4097,12 +4041,6 @@
               "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/items/da_voidstaff.png"
             }
           ]
-        },
-        {
-          "name": "조이",
-          "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_zoe19.png",
-          "stars": 2,
-          "items": []
         },
         {
           "name": "레넥톤",
