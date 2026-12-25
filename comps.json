@@ -1,7 +1,7 @@
 {
-  "sourceNote": "TFT Note 12월 15일 수정, 12월 25일 갱신",
+  "sourceNote": "TFT Note 12월 15일 수정, 12월 26일 갱신",
   "notePublishedAt": "2026-12-15T13:21:37.089Z",
-  "updatedAt": "2026-12-25T16:58:24+09:00",
+  "updatedAt": "2026-12-26T07:56:12+09:00",
   "comps": [
     {
       "name": "베인 그레이브즈",
@@ -1396,7 +1396,12 @@
           "name": "룰루",
           "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_lulu19.png",
           "stars": 2,
-          "items": []
+          "items": [
+            {
+              "name": "쇼진의 창",
+              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/items/da_spearofshojin.png"
+            }
+          ]
         },
         {
           "name": "애니",
@@ -1406,6 +1411,10 @@
             {
               "name": "가고일 돌갑옷",
               "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/items/da_gargoylestoneplate.png"
+            },
+            {
+              "name": "크라운가드",
+              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/items/da_crownguard.png"
             }
           ]
         },
@@ -1413,12 +1422,7 @@
           "name": "애쉬",
           "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_ashe19.png",
           "stars": 2,
-          "items": [
-            {
-              "name": "최후의 속삭임",
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/items/da_lastwhisper.png"
-            }
-          ]
+          "items": []
         }
       ],
       "augments": [
