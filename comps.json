@@ -1,7 +1,7 @@
 {
   "sourceNote": "TFT Note 12월 15일 수정, 12월 27일 갱신",
   "notePublishedAt": "2026-12-15T13:21:37.089Z",
-  "updatedAt": "2026-12-27T07:56:11+09:00",
+  "updatedAt": "2026-12-27T16:58:13+09:00",
   "comps": [
     {
       "name": "베인 그레이브즈",
@@ -3523,18 +3523,18 @@
           "boardIndex": 25
         },
         {
-          "name": "브라움",
-          "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_braum19.png",
-          "stars": 3,
-          "items": [],
-          "boardIndex": 18
-        },
-        {
           "name": "에코",
           "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_ekko19.png",
           "stars": 2,
           "items": [],
           "boardIndex": 17
+        },
+        {
+          "name": "브라움",
+          "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_braum19.png",
+          "stars": 3,
+          "items": [],
+          "boardIndex": 18
         },
         {
           "name": "아무무",
@@ -3671,7 +3671,7 @@
       ],
       "intro": "",
       "conditions": [],
-      "teamCode": "0241C4173F63FC3EF4183EE3FB000000TFTSet19"
+      "teamCode": "0241C4173FC3F63EF4183EE3FB000000TFTSet19"
     },
     {
       "name": "Sad Senna",
