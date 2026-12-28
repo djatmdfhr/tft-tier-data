@@ -1,7 +1,7 @@
 {
-  "sourceNote": "TFT Note 12월 27일 수정, 12월 28일 갱신",
+  "sourceNote": "TFT Note 12월 27일 수정, 12월 29일 갱신",
   "notePublishedAt": "2026-12-27T13:13:46.274Z",
-  "updatedAt": "2026-12-28T16:58:10+09:00",
+  "updatedAt": "2026-12-29T07:56:35+09:00",
   "comps": [
     {
       "name": "베인 그레이브즈",
@@ -2194,6 +2194,10 @@
             {
               "name": "모렐로노미콘",
               "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/items/da_morellonomicon.png"
+            },
+            {
+              "name": "쇼진의 창",
+              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/items/da_spearofshojin.png"
             }
           ],
           "boardIndex": 26
@@ -2269,14 +2273,14 @@
           ]
         },
         {
-          "name": "레넥톤",
-          "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_renekton19.png",
+          "name": "애니",
+          "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_annie19.png",
           "stars": 2,
           "items": []
         },
         {
-          "name": "애니",
-          "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_annie19.png",
+          "name": "레넥톤",
+          "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_renekton19.png",
           "stars": 2,
           "items": []
         }
@@ -3426,6 +3430,170 @@
       "teamCode": "0240E3F83EF3F743943E43D401000000TFTSet19"
     },
     {
+      "name": "Sad Sax",
+      "tier": "B",
+      "playstyle": "3코스트 리롤",
+      "difficulty": "쉬움",
+      "units": [
+        {
+          "name": "잭스",
+          "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_jax19.png",
+          "stars": 2,
+          "items": [],
+          "boardIndex": 18
+        },
+        {
+          "name": "갈리오",
+          "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_galio19.png",
+          "stars": 2,
+          "items": [],
+          "boardIndex": 16
+        },
+        {
+          "name": "크산테",
+          "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_ksante19.png",
+          "stars": 2,
+          "items": [],
+          "boardIndex": 15
+        },
+        {
+          "name": "스웨인",
+          "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_swain19.png",
+          "stars": 2,
+          "items": [],
+          "boardIndex": 17
+        },
+        {
+          "name": "아무무",
+          "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_amumu19.png",
+          "stars": 3,
+          "items": [
+            {
+              "name": "가고일 돌갑옷",
+              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/items/da_gargoylestoneplate.png"
+            },
+            {
+              "name": "크라운가드",
+              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/items/da_crownguard.png"
+            },
+            {
+              "name": "정령의 형상",
+              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/items/da_spiritvisage.png"
+            }
+          ],
+          "boardIndex": 3
+        },
+        {
+          "name": "바드",
+          "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_bard19.png",
+          "stars": 3,
+          "items": [
+            {
+              "name": "보석 건틀릿",
+              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/items/da_jeweledgauntlet.png"
+            },
+            {
+              "name": "타격대의 철퇴",
+              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/items/da_strikersflail.png"
+            },
+            {
+              "name": "내셔의 이빨",
+              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/items/da_nashorstooth.png"
+            }
+          ],
+          "boardIndex": 21
+        },
+        {
+          "name": "멜",
+          "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_mel19.png",
+          "stars": 2,
+          "items": [
+            {
+              "name": "모렐로노미콘",
+              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/items/da_morellonomicon.png"
+            },
+            {
+              "name": "공허의 지팡이",
+              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/items/da_voidstaff.png"
+            }
+          ],
+          "boardIndex": 23
+        }
+      ],
+      "earlyUnits": [
+        {
+          "name": "세트",
+          "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_sett19.png",
+          "stars": 2,
+          "items": []
+        },
+        {
+          "name": "유나라",
+          "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_yunara19.png",
+          "stars": 2,
+          "items": []
+        },
+        {
+          "name": "엘리스",
+          "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_elise19.png",
+          "stars": 2,
+          "items": [
+            {
+              "name": "가고일 돌갑옷",
+              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/items/da_gargoylestoneplate.png"
+            }
+          ]
+        },
+        {
+          "name": "바드",
+          "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_bard19.png",
+          "stars": 2,
+          "items": [
+            {
+              "name": "보석 건틀릿",
+              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/items/da_jeweledgauntlet.png"
+            },
+            {
+              "name": "내셔의 이빨",
+              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/items/da_nashorstooth.png"
+            }
+          ]
+        }
+      ],
+      "augments": [
+        "3단계 군단",
+        "Jazz19 Dig On This",
+        "19 Jazz Circlet",
+        "고독한 방패",
+        "Fighter Apprentice",
+        "영웅 꾸러미++",
+        "프리즘 티켓",
+        "챔피언 배달+"
+      ],
+      "augmentTypes": [
+        "ITEMS",
+        "ECON",
+        "COMBAT"
+      ],
+      "tips": [
+        {
+          "stage": "Stage 2",
+          "tip": "Ideally play around a Bard opener that can win streak. Tank any upgraded unit in the front until you find Amumu. "
+        },
+        {
+          "stage": "Stage 3",
+          "tip": "Add Jazz and frontline as you go. Finish Bard items by end of stage. If you are very rich, you can level to 7 early on 3-5 and roll for upgrades."
+        },
+        {
+          "stage": "Stage 4",
+          "tip": "Aim to have Bard 2 and Amumu 2* by 4-1. Then econ up and slow roll for 3*. Once you finish, push levels for 5 costs."
+        }
+      ],
+      "intro": "",
+      "conditions": [],
+      "teamCode": "0240740041142D3EF3F4419000000000TFTSet19"
+    },
+    {
       "name": "Sona Max Cap",
       "tier": "B",
       "playstyle": "빠른 9레벨",
@@ -3653,170 +3821,6 @@
       "intro": "",
       "conditions": [],
       "teamCode": "0240041142D4014194123FB42A44842CTFTSet19"
-    },
-    {
-      "name": "Sad Sax",
-      "tier": "B",
-      "playstyle": "3코스트 리롤",
-      "difficulty": "쉬움",
-      "units": [
-        {
-          "name": "잭스",
-          "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_jax19.png",
-          "stars": 2,
-          "items": [],
-          "boardIndex": 18
-        },
-        {
-          "name": "갈리오",
-          "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_galio19.png",
-          "stars": 2,
-          "items": [],
-          "boardIndex": 16
-        },
-        {
-          "name": "크산테",
-          "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_ksante19.png",
-          "stars": 2,
-          "items": [],
-          "boardIndex": 15
-        },
-        {
-          "name": "스웨인",
-          "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_swain19.png",
-          "stars": 2,
-          "items": [],
-          "boardIndex": 17
-        },
-        {
-          "name": "아무무",
-          "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_amumu19.png",
-          "stars": 3,
-          "items": [
-            {
-              "name": "가고일 돌갑옷",
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/items/da_gargoylestoneplate.png"
-            },
-            {
-              "name": "크라운가드",
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/items/da_crownguard.png"
-            },
-            {
-              "name": "정령의 형상",
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/items/da_spiritvisage.png"
-            }
-          ],
-          "boardIndex": 3
-        },
-        {
-          "name": "바드",
-          "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_bard19.png",
-          "stars": 3,
-          "items": [
-            {
-              "name": "보석 건틀릿",
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/items/da_jeweledgauntlet.png"
-            },
-            {
-              "name": "타격대의 철퇴",
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/items/da_strikersflail.png"
-            },
-            {
-              "name": "내셔의 이빨",
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/items/da_nashorstooth.png"
-            }
-          ],
-          "boardIndex": 21
-        },
-        {
-          "name": "멜",
-          "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_mel19.png",
-          "stars": 2,
-          "items": [
-            {
-              "name": "모렐로노미콘",
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/items/da_morellonomicon.png"
-            },
-            {
-              "name": "공허의 지팡이",
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/items/da_voidstaff.png"
-            }
-          ],
-          "boardIndex": 23
-        }
-      ],
-      "earlyUnits": [
-        {
-          "name": "세트",
-          "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_sett19.png",
-          "stars": 2,
-          "items": []
-        },
-        {
-          "name": "유나라",
-          "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_yunara19.png",
-          "stars": 2,
-          "items": []
-        },
-        {
-          "name": "엘리스",
-          "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_elise19.png",
-          "stars": 2,
-          "items": [
-            {
-              "name": "가고일 돌갑옷",
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/items/da_gargoylestoneplate.png"
-            }
-          ]
-        },
-        {
-          "name": "바드",
-          "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_bard19.png",
-          "stars": 2,
-          "items": [
-            {
-              "name": "보석 건틀릿",
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/items/da_jeweledgauntlet.png"
-            },
-            {
-              "name": "내셔의 이빨",
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/items/da_nashorstooth.png"
-            }
-          ]
-        }
-      ],
-      "augments": [
-        "3단계 군단",
-        "Jazz19 Dig On This",
-        "19 Jazz Circlet",
-        "고독한 방패",
-        "Fighter Apprentice",
-        "영웅 꾸러미++",
-        "프리즘 티켓",
-        "챔피언 배달+"
-      ],
-      "augmentTypes": [
-        "ITEMS",
-        "ECON",
-        "COMBAT"
-      ],
-      "tips": [
-        {
-          "stage": "Stage 2",
-          "tip": "Ideally play around a Bard opener that can win streak. Tank any upgraded unit in the front until you find Amumu. "
-        },
-        {
-          "stage": "Stage 3",
-          "tip": "Add Jazz and frontline as you go. Finish Bard items by end of stage. If you are very rich, you can level to 7 early on 3-5 and roll for upgrades."
-        },
-        {
-          "stage": "Stage 4",
-          "tip": "Aim to have Bard 2 and Amumu 2* by 4-1. Then econ up and slow roll for 3*. Once you finish, push levels for 5 costs."
-        }
-      ],
-      "intro": "",
-      "conditions": [],
-      "teamCode": "0240740041142D3EF3F4419000000000TFTSet19"
     }
   ]
 }
