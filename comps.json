@@ -1,7 +1,7 @@
 {
-  "sourceNote": "TFT Note 12월 27일 수정, 1월 1일 갱신",
+  "sourceNote": "TFT Note 12월 27일 수정, 1월 2일 갱신",
   "notePublishedAt": "2026-12-27T13:13:46.274Z",
-  "updatedAt": "2027-01-01T16:58:30+09:00",
+  "updatedAt": "2027-01-02T07:56:29+09:00",
   "comps": [
     {
       "name": "베인 그레이브즈",
@@ -2139,6 +2139,176 @@
       "intro": "",
       "conditions": [],
       "teamCode": "024163F242E4304443F0000000000000TFTSet19"
+    },
+    {
+      "name": "Draven Kai'Sa Striker",
+      "tier": "A",
+      "playstyle": "3코스트 리롤",
+      "difficulty": "보통",
+      "units": [
+        {
+          "name": "그라가스",
+          "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_gragas19.png",
+          "stars": 2,
+          "items": [],
+          "boardIndex": 1
+        },
+        {
+          "name": "일라오이",
+          "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_illaoi19.png",
+          "stars": 2,
+          "items": [],
+          "boardIndex": 2
+        },
+        {
+          "name": "바드",
+          "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_bard19.png",
+          "stars": 2,
+          "items": [],
+          "boardIndex": 21
+        },
+        {
+          "name": "갈리오",
+          "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_galio19.png",
+          "stars": 2,
+          "items": [],
+          "boardIndex": 3
+        },
+        {
+          "name": "브라움",
+          "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_braum19.png",
+          "stars": 3,
+          "items": [
+            {
+              "name": "가고일 돌갑옷",
+              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/items/da_gargoylestoneplate.png"
+            },
+            {
+              "name": "크라운가드",
+              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/items/da_crownguard.png"
+            },
+            {
+              "name": "수호자의 맹세",
+              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/items/da_protectorsvow.png"
+            }
+          ],
+          "boardIndex": 4
+        },
+        {
+          "name": "드레이븐",
+          "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_draven19.png",
+          "stars": 3,
+          "items": [
+            {
+              "name": "무한의 대검",
+              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/items/da_infinityedge.png"
+            },
+            {
+              "name": "쇼진의 창",
+              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/items/da_spearofshojin.png"
+            },
+            {
+              "name": "최후의 속삭임",
+              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/items/da_lastwhisper.png"
+            }
+          ],
+          "boardIndex": 26
+        },
+        {
+          "name": "카이사",
+          "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_kaisa19.png",
+          "stars": 3,
+          "items": [
+            {
+              "name": "구인수의 격노검",
+              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/items/da_guinsoosrageblade.png"
+            },
+            {
+              "name": "크라켄의 분노",
+              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/items/da_krakensfury.png"
+            },
+            {
+              "name": "신속타격 상징",
+              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/items/tft_emblem_changeme.png"
+            }
+          ],
+          "boardIndex": 25
+        },
+        {
+          "name": "트위스티드 페이트",
+          "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_twistedfate19.png",
+          "stars": 2,
+          "items": [],
+          "boardIndex": 27
+        }
+      ],
+      "earlyUnits": [
+        {
+          "name": "나르",
+          "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_gnar19.png",
+          "stars": 2,
+          "items": []
+        },
+        {
+          "name": "코부코",
+          "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_kobuko19.png",
+          "stars": 2,
+          "items": []
+        },
+        {
+          "name": "직스",
+          "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_ziggs19.png",
+          "stars": 2,
+          "items": []
+        },
+        {
+          "name": "카이사",
+          "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_kaisa19.png",
+          "stars": 2,
+          "items": [
+            {
+              "name": "구인수의 격노검",
+              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/items/da_guinsoosrageblade.png"
+            },
+            {
+              "name": "신속타격 상징",
+              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/items/tft_emblem_changeme.png"
+            }
+          ]
+        }
+      ],
+      "augments": [
+        "All That Shimmers",
+        "빛비늘 정수",
+        "넘치는 대검",
+        "챔피언 배달+",
+        "고독한 방패",
+        "3단계 군단",
+        "간이 대장간",
+        "19 Swiftstriker Circlet"
+      ],
+      "augmentTypes": [
+        "ITEMS",
+        "ECON",
+        "COMBAT"
+      ],
+      "tips": [
+        {
+          "stage": "Stage 2",
+          "tip": "Play for win streak. Slam every item for Draven / Kai'Sa. Generally, gold chance drop % is bait but if you're guaranteed to win, you can greed."
+        },
+        {
+          "stage": "Stage 3",
+          "tip": "Add more Trickshot and Juggernaut frontline as you go. Try to focus on itemizing 1 of Draven / Viego first + tank before working on the other carry."
+        },
+        {
+          "stage": "Stage 4",
+          "tip": "Aim to have Kai'Sa 2 and Draven 2 with upgraded frontline tank 2* by 4-1. Then econ up and slow roll for 3*. Once you finish, push levels for 4 Trickshot."
+        }
+      ],
+      "intro": "",
+      "conditions": [],
+      "teamCode": "024034053F44003F63FA40A435000000TFTSet19"
     },
     {
       "name": "Ahri Yuumi",
